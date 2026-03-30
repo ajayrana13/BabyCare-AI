@@ -1,0 +1,8 @@
+{
+  "name": "BabyCare AI",
+  "description": "The ultimate newborn companion: Cry interpreter, health analyzer, care tracker, and AI assistant.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
